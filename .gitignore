@@ -1,8 +1,21 @@
+# Python environment and cache
 .venv/
 __pycache__/
 *.pyc
+
+# Dataset and model weights
 dataset/
 *.pth
 *.pt
+
+# Private biometric data
+backend/gallery/
+outputs/reports/custom_*.json
+
+# Private videos and face screenshots
+outputs/videos/
+outputs/plots/demo_screenshots/
+
+# Secrets and temporary files
 .env
 .ipynb_checkpoints/

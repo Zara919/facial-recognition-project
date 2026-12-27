@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+opencv-python==4.11.0.86
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
